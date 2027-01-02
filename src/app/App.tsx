@@ -5,7 +5,7 @@ const cafeAmazon : Transaction = {
     id: "1",
     type: "expense",
     title: "Cafe Amazon",
-    category: { id: "food", name: "Food & Drink", icon: "coffee" },
+    category: { id: "food", name: "Food & Drink", icon: "coffee", color: "blue" },
     walletName: "Test Wallet",
     amountMinor: 8930943,
     currency: "THB",

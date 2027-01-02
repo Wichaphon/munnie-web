@@ -1,5 +1,6 @@
 import { formatMoney } from "@/lib/formatMoney"
 import type { Transaction, TransactionType } from "@/features/transactions/types"
+import { CategoryIcon } from "@/features/categories/components/CategoryIcon"
 
 type TransactionItemProps = {
     transaction: Transaction,
@@ -16,6 +17,8 @@ const { sign, className } = amountStyles[transaction.type]
 
     return (
     <div className="flex items-center gap-3 py-4">
+        <CategoryIcon category={transaction.category}/>
+
         {/* title box */}
         <div className="min-w-0 flex-1">
             <div className="mb-0.5 flex items-center gap-2">

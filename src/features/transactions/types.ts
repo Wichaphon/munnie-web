@@ -1,4 +1,5 @@
 import type { CurrencyCode } from "@/lib/formatMoney"
+import type { Category } from "@/features/categories/types"
 
 export type TransactionType = "income" | "expense" | "transfer"
 
@@ -12,12 +13,4 @@ export type Transaction = {
     currency : CurrencyCode,
     occurredAt: string,
     hasSlip: boolean,
-}
-
-export type CategoryIcon = "coffee" | "briefcase" | "train" | "bag"
-
-export type Category = {
-    id: string,
-    name: string,
-    icon: CategoryIcon,
 }
