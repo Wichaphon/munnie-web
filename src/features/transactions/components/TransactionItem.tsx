@@ -1,4 +1,5 @@
 import { formatMoney } from "@/lib/formatMoney"
+import { formatDateTime } from "@/lib/formatDateTime"
 import type { Transaction, TransactionType } from "@/features/transactions/types"
 import { CategoryIcon } from "@/features/categories/components/CategoryIcon"
 
@@ -30,7 +31,7 @@ const { sign, className } = amountStyles[transaction.type]
                 )}
             </div>
             <p className="truncate text-body-sm text-muted-slate">
-                {transaction.walletName} · {transaction.occurredAt}
+                {transaction.walletName} · {formatDateTime(transaction.occurredAt)}
             </p>
         </div>
 
